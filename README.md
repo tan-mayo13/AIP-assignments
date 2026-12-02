@@ -23,13 +23,3 @@ The repository includes computational assignments, practical implementations, an
 ## Repository Contents
 
 Each folder contains the respective assignment files and an individual README describing its objectives, methodology, tools, and implementation.
-
-## Author
-
-**Tanmayee Reddy**  
-B.Tech. Computational Biology  
-Mahindra University
-
-## Course
-
-AI in Pharmacovigilance
